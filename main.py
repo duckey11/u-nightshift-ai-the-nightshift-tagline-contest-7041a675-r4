@@ -7,7 +7,7 @@ Deterministic: the same bytes on every run.
 
 import os
 
-TAGLINE = "Nightshift keeps the public receipt for x402 agent payments on-chain, corrected in the open."
+TAGLINE = "Nightshift posts the public receipt for x402 agent payments on-chain, corrected in the open."
 
 OUTPUT_PATH = "/output/entry.txt"
 
